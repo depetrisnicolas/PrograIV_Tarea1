@@ -1,1 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  background: #f3f3f4;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.btn-primary {
+  background-color: #4f46e5;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #4f46e5;
+}
+html {
+  overflow-y: scroll;
+}
